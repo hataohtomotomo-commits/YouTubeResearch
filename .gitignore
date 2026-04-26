@@ -1,0 +1,22 @@
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment
+.env
+
+# OS
+.DS_Store
+
+# Excel outputs
+*.xlsx
